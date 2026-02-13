@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <title>Romantic Valentine Surprise</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="romanticMusic" loop preload="none">
+        <source src="RK.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div id="loginContainer" class="login-container">
+        <h1>Welcome to Valentine's Surprise! 💕</h1>
+        <p>Please enter your name to continue:</p>
+        <input type="text" id="nameInput" placeholder="Your Name" maxlength="20">
+        <button id="loginBtn" onclick="login()">Enter 💖</button>
+    </div>
+
+    <div id="mainContainer" class="hidden">
+        <div class="hearts-container" id="heartsContainer"></div>
+        <div class="container">
+            <div id="box" onclick="openBox()">
+                <div class="lid"></div>
+                <div class="gift">🎁</div>
+                <p>Click to Open! 💖</p>
+            </div>
+
+            <div id="message" class="hidden">
+                <button id="closeBtn" onclick="closeMessage()">✖</button>
+                <h1 id="personalizedMessage">Happy Valentine's Day! ❤️</h1>
+                <p>To the colleagues who became true friends: thank you for being my support system through all the deadlines and different situations we've faced together. Even when life gets busy and I can't always be present, I am constantly rooting for your growth and happiness. You’ve played such a huge role in my journey and my success—Happy Valentine's Day!.</p>
+                <p>Forever, with love.</p>
+                
+                <!-- New Interaction Buttons -->
+                <!-- <div class="interaction-buttons">
+                    <button class="interaction-btn hug-btn" onclick="sendHug()">🤗 Send Hug</button>
+                    <button class="interaction-btn like-btn" onclick="sendLike()">❤️ Like</button>
+                    <button class="interaction-btn kiss-btn" onclick="sendKiss()">💋 Kiss</button>
+                    <button class="interaction-btn plane-btn" onclick="sendPlane()">✈️ Send Plane</button>
+                </div> -->
+            </div>
+        </div>
+
+        <div class="garden" id="garden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
